@@ -6,6 +6,14 @@ Comecei a desenvolver há cerca de 10 anos. Minha trajetória começou nos games
 
 O que começou como hobby virou profissão. Hoje trabalho como **desenvolvedor freelancer**, com foco na criação de **sites e sistemas para advogados e escritórios de advocacia**. Gosto de entender como cada escritório trabalha e transformar as necessidades do dia a dia em ferramentas simples de usar.
 
+## Projeto em destaque
+
+**[Formulário Acessível](https://github.com/WallaceAngel/formulario-acessivel)**
+
+Biblioteca JavaScript sem dependências para formulários de contato. Mostra mensagens junto aos campos e um resumo de erros navegável pelo teclado.
+
+[Testar a demo online](https://wallaceangel.github.io/formulario-acessivel/demo.html)
+
 ## Código aberto
 
 **[BrasilAPI · Guia de documentação OpenAPI](https://github.com/BrasilAPI/BrasilAPI/pull/970)**
