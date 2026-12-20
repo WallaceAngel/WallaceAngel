@@ -1,8 +1,10 @@
 ![WallaceAngel em fundo azul-escuro, com o monograma WA em metal](./banner.png)
 
-# Olá, eu sou o Wallace 👋
+# Olá, eu sou o Wallace, tenho 25 anos!
 
-Estou dando meus primeiros passos no código aberto. Comecei pelo BrasilAPI, melhorando a documentação para quem vai contribuir com novos endpoints.
+Comecei a desenvolver há cerca de 10 anos. Minha trajetória começou nos games, criando e administrando meus próprios servidores. Passei pelo **DDTank Trinity**, pela **Rede Trinity** no Minecraft e pelo **Morangos RP** e **Condado RP** no GTA Roleplay.
+
+O que começou como hobby virou profissão. Hoje trabalho como **desenvolvedor freelancer**, com foco na criação de **sites e sistemas para advogados e escritórios de advocacia**. Gosto de entender como cada escritório trabalha e transformar as necessidades do dia a dia em ferramentas simples de usar.
 
 ## Código aberto
 
